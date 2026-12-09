@@ -1,0 +1,60 @@
+{
+  "profile": {
+    "name": "Learner",
+    "stage": "baseline",
+    "week": 1,
+    "route": null,
+    "dailyMinutes": 12,
+    "focusMix": {
+      "work": 35,
+      "travel": 35,
+      "daily": 30
+    }
+  },
+  "stats": {
+    "sessionsCompleted": 0,
+    "minutesPracticed": 0,
+    "phrasesMastered": 0,
+    "lastPracticeDate": null,
+    "weeklySessions": 0
+  },
+  "taskLevels": {
+    "selfIntroduction": "L0",
+    "travelRoleplay": "L0",
+    "projectIntroduction": "L0",
+    "workEmail": "L0",
+    "listeningRetell": "L0"
+  },
+  "weakPoints": [],
+  "phraseCards": [
+    {
+      "id": "demo-work",
+      "prompt": "礼貌地确认时间",
+      "answer": "Just to confirm, what time should we meet?",
+      "example": "Just to confirm, what time should we meet tomorrow?",
+      "category": "work",
+      "dueAt": "2000-01-01",
+      "interval": 0,
+      "reviews": 0,
+      "mastery": "learning"
+    },
+    {
+      "id": "demo-travel",
+      "prompt": "询问车站在哪里",
+      "answer": "Could you tell me where the station is?",
+      "example": "Excuse me, could you tell me where the station is?",
+      "category": "travel",
+      "dueAt": "2000-01-01",
+      "interval": 0,
+      "reviews": 0,
+      "mastery": "learning"
+    }
+  ],
+  "chat": {
+    "threadId": null,
+    "messages": [],
+    "lastMode": "diagnostic"
+  },
+  "sessions": [],
+  "cheatSheets": []
+}

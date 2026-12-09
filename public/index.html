@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#172420">
+    <title>Context English</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <div id="app" class="app-shell" aria-live="polite">
+      <aside class="sidebar">
+        <div class="brand" aria-label="Context English">
+          <span class="brand-mark">CE</span>
+          <span class="brand-copy"><strong>Context</strong><small>English practice</small></span>
+        </div>
+        <nav class="primary-nav" aria-label="主要导航">
+          <button class="nav-item is-active" data-view="today"><i data-lucide="calendar-days"></i><span>今天</span></button>
+          <button class="nav-item" data-view="coach"><i data-lucide="messages-square"></i><span>示例教练</span></button>
+          <button class="nav-item" data-view="phrases"><i data-lucide="layers-3"></i><span>语块复习</span><b id="dueBadge">0</b></button>
+          <button class="nav-item" data-view="progress"><i data-lucide="chart-no-axes-column-increasing"></i><span>学习进度</span></button>
+          <button class="nav-item" data-view="sheets"><i data-lucide="notebook-tabs"></i><span>速查表</span></button>
+        </nav>
+        <div class="sidebar-foot">
+          <span class="connection-dot" id="connectionDot"></span>
+          <div><strong id="connectionLabel">加载演示</strong><small>本地脚本演示</small></div>
+        </div>
+      </aside>
+
+      <main class="main-area">
+        <header class="topbar">
+          <div>
+            <p class="topbar-kicker" id="dateLabel"></p>
+            <h1 id="viewTitle">今天的训练</h1>
+          </div>
+          <div class="topbar-actions">
+            <div class="duration-switch" aria-label="训练时长">
+              <button data-minutes="12">12 分钟</button>
+              <button class="is-active" data-minutes="30">30 分钟</button>
+            </div>
+            <button class="icon-button" id="refreshButton" title="刷新学习记录" aria-label="刷新学习记录"><i data-lucide="refresh-cw"></i></button>
+          </div>
+        </header>
+
+        <section id="view" class="view"></section>
+      </main>
+
+      <nav class="mobile-nav" aria-label="移动端导航">
+        <button class="is-active" data-view="today"><i data-lucide="calendar-days"></i><span>今天</span></button>
+        <button data-view="coach"><i data-lucide="messages-square"></i><span>教练</span></button>
+        <button data-view="phrases"><i data-lucide="layers-3"></i><span>语块</span></button>
+        <button data-view="progress"><i data-lucide="chart-no-axes-column-increasing"></i><span>进度</span></button>
+        <button data-view="sheets"><i data-lucide="notebook-tabs"></i><span>速查</span></button>
+      </nav>
+    </div>
+
+    <div id="toast" class="toast" role="status"></div>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
